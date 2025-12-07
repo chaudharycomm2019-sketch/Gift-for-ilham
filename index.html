@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ilham 💗</title>
+
+<style>
+body {
+    font-family: "Poppins", sans-serif;
+    background: #ffeef3;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Page System */
+.page { display: none; padding: 25px; }
+.active { display: block; }
+
+/* Headings */
+h1 {
+    font-size: 34px;
+    color: #e93a6f;
+    margin-top: 20px;
+    animation: fadeIn 1s ease;
+}
+h2 {
+    color: #d72658;
+    font-size: 18px;
+    margin-top: -8px;
+}
+
+/* Buttons */
+.button {
+    background: #ff4d78;
+    padding: 12px 26px;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    display: inline-block;
+    margin-top: 22px;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(255, 65, 110, 0.2);
+}
+.button:active { transform: scale(0.96); }
+
+/* Floating hearts (light optimized) */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: #ff7fa3;
+    font-size: 18px;
+    animation: floatUp 5s linear;
+    opacity: 0.5;
+}
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 0.6; }
+    to { transform: translateY(-110vh); opacity: 0; }
+}
+
+/* Sparkles (super light) */
+.sparkle {
+    position: fixed;
+    top: -10px;
+    font-size: 9px;
+    color: gold;
+    animation: sparkleFall 3s linear;
+    opacity: 0.7;
+}
+@keyframes sparkleFall {
+    from { transform: translateY(0); opacity: 0.7; }
+    to { transform: translateY(120vh); opacity: 0; }
+}
+
+/* Balloons (lighter animation) */
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    font-size: 30px;
+    animation: balloonUp 7s linear;
+    opacity: 0.6;
+}
+@keyframes balloonUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120vh); }
+}
+
+/* Slideshow */
+.slideshow img {
+    width: 85%;
+    border-radius: 12px;
+    display: none;
+}
+.slideshow img.active {
+    display: block;
+    animation: fadeIn 1s ease;
+}
+
+/* Envelope */
+.envelope {
+    width: 160px;
+    height: 100px;
+    background: #ff6a8e;
+    margin: 20px auto;
+    border-radius: 8px;
+    transition: transform 0.8s ease;
+}
+.envelope.open {
+    transform: rotateX(180deg);
+}
+
+/* Typewriter */
+.typewriter {
+    font-size: 18px;
+    width: 90%;
+    margin: 20px auto;
+    min-height: 130px;
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
+
+/* Compliments */
+#compliments {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #e53664;
+    min-height: 35px;
+}
+.fade { animation: fadeIn 1.5s forwards; opacity: 0; }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+/* Final Card */
+.final-card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    width: 85%;
+    margin: 25px auto;
+    animation: fadeIn 1.4s ease;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.credit {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Very Light Floating Decorations -->
+<script>
+// hearts
+setInterval(() => {
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💗";
+  h.style.left=Math.random()*100+"vw";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+},700);
+
+// sparkles
+setInterval(() => {
+  let s=document.createElement("div");
+  s.className="sparkle";
+  s.innerHTML="✨";
+  s.style.left=Math.random()*100+"vw";
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),4000);
+},550);
+
+// balloons
+setInterval(() => {
+  let b=document.createElement("div");
+  b.className="balloon";
+  b.innerHTML="🎈";
+  b.style.left=Math.random()*100+"vw";
+  document.body.appendChild(b);
+  setTimeout(()=>b.remove(),7000);
+},1800);
+</script>
+
+<!-- Light, aesthetic chime (2kb) -->
+<audio id="chime" preload="auto">
+<source src="data:audio/mp3;base64,//uQxAAAAAAAAAAAAAAAAAAAAAAAWGluZwAAAA8AAAACAAACcQCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC" type="audio/mp3">
+</audio>
+
+<!-------------- PAGE 1 --------------->
+<div id="page1" class="page active">
+    <h1>Happy Birthday, Ilham 💗</h1>
+    <h2>7 December — a soft day made brighter by you ✨</h2>
+
+    <p>Your aesthetic birthday surprise is ready for you.</p>
+
+    <a class="button" onclick="gotoPage2()">Press here</a>
+</div>
+
+
+<!-------------- PAGE 2 --------------->
+<div id="page2" class="page">
+
+    <div class="slideshow">
+        <img class="active" src="https://i.imgur.com/1.jpg">
+        <img src="https://i.imgur.com/2.jpg">
+        <img src="https://i.imgur.com/3.jpg">
+    </div>
+
+    <div id="envelope" class="envelope"></div>
+
+    <div id="typewriter" class="typewriter"></div>
+
+    <div id="compliments"></div>
+
+    <div id="finalCard" class="final-card" style="display:none;">
+        <h3>💌 A Final Note</h3>
+        <p>You deserve beauty, softness, warmth… and the whole world, Ilham. 💗</p>
+    </div>
+
+    <p style="margin-top:20px;opacity:0.6;">sorry i have done only this much for you 💗</p>
+</div>
+
+<div class="credit">@1blamefarhan</div>
+
+<script>
+// Page switch
+function gotoPage2(){
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+}
+
+// Slideshow
+let slideIndex=0;
+setInterval(()=>{
+  let slides=document.querySelectorAll(".slideshow img");
+  slides.forEach(s=>s.classList.remove("active"));
+  slides[slideIndex].classList.add("active");
+  slideIndex=(slideIndex+1)%slides.length;
+},2400);
+
+// Envelope → Start Typewriter
+document.getElementById("envelope").addEventListener("click",()=>{
+  document.getElementById("envelope").classList.add("open");
+  document.getElementById("chime").play(); // soft tone
+  startTypewriter();
+});
+
+// Typewriter
+let msg =
+"Dear Ilham,\n\n"+
+"You bring warmth,\n"+
+"light, softness — just by being you.\n\n"+
+"I wanted this little moment\n"+
+"to feel as beautiful as you are. 💗\n";
+
+let i=0;
+function startTypewriter(){
+  let tw=document.getElementById("typewriter");
+  function type(){
+    if(i<msg.length){
+      tw.innerHTML+=msg.charAt(i);
+      i++;
+      setTimeout(type,35);
+    } else showCompliments();
+  }
+  type();
+}
+
+// Compliments
+const comps=[
+  "Your smile is soft sunshine ☀️",
+  "Your presence feels warm and gentle 🌷",
+  "Your kindness is rare and precious 💗",
+  "You deserve all good things ✨",
+  "You make the world softer 💞",
+  "You are unforgettable, Ilham 🤍"
+];
+
+let ci=0;
+function showCompliments(){
+  const div=document.getElementById("compliments");
+  function next(){
+    if(ci<comps.length){
+      div.innerHTML=`<div class='fade'>${comps[ci]}</div>`;
+      ci++;
+      setTimeout(next,2000);
+    } else {
+      document.getElementById("finalCard").style.display="block";
+    }
+  }
+  next();
+}
+</script>
+
+</body>
+</html>
